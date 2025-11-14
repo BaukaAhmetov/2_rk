@@ -1,0 +1,5 @@
+plt.figure(figsize=(5,2))
+plt.axis("off")
+plt.table(cellText=df_top.values, colLabels=df_top.columns, loc="center")
+plt.title("Top 5 Nodes by Betweenness Centrality")
+plt.show()
